@@ -60,13 +60,11 @@ Have an idea for a website, web application, API, or automation workflow?
 I'm interested in building useful digital products and collaborating on interesting projects.
 
 ---
-
 ### 📫 Connect With Me
 
-- [GitHub](https://github.com/nitinnegi2121)
-- [Portfolio – Nexa Digital](https://nexa-digital-orpin.vercel.app/)
-- [LinkedIn –(https://www.linkedin.com/in/nitin-singh122/)]
-
----
+- 📧 Email: nitinnegi71741@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/nitin-singh122/
+- 💻 GitHub: https://github.com/nitinnegi2121
+- 🌐 Portfolio: https://nexa-digital-orpin.vercel.app/
 
 *Always learning. Always building. Always improving.* 🚀
