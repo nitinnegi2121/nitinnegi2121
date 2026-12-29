@@ -45,9 +45,9 @@ I build browser automation scripts to simplify repetitive workflows and improve 
 
 | Platform | Automation | Source Code |
 |---|---|---|
-| Instahyre | Job application workflow automation | [View Gist](YOUR_INSTAHYRE_GIST_URL) |
-| Wellfound | Job discovery and application assistance | [View Gist](YOUR_WELLFOUND_GIST_URL) |
-| Uplers | Job application workflow automation | [View Gist](YOUR_UPLERS_GIST_URL) |
+| Instahyre | Job application workflow automation | [View Gist](https://gist.github.com/nitinnegi2121/dfe9bf47c15c3e84d1b66aacb7f2211b) |
+| Wellfound | Job discovery and application assistance | [View Gist](https://gist.github.com/nitinnegi2121/f5982129f45dfeec9a9afc416b664f73) |
+| Uplers | Job application workflow automation | [View Gist](https://gist.github.com/nitinnegi2121/cbd65dd04744f4d48f6b74b2d09598dd) |
 
 🔗 **[Explore All My Automation Gists](https://gist.github.com/nitinnegi2121)**
 
