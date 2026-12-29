@@ -39,15 +39,17 @@ I enjoy taking ideas from concept to deployment, exploring new technologies, and
 
 ---
 
-### ⚙️ Automation Projects
+### ⚙️ Automation & Productivity Tools
 
-I also experiment with browser automation and productivity workflows.
+I build browser automation scripts to simplify repetitive workflows and improve productivity.
 
-- [Instahyre Automation – Add Gist URL]
-- [Wellfound Automation – Add Gist URL]
-- [Uplers Automation – Add Gist URL]
+| Platform | Automation | Source Code |
+|---|---|---|
+| Instahyre | Job application workflow automation | [View Gist](YOUR_INSTAHYRE_GIST_URL) |
+| Wellfound | Job discovery and application assistance | [View Gist](YOUR_WELLFOUND_GIST_URL) |
+| Uplers | Job application workflow automation | [View Gist](YOUR_UPLERS_GIST_URL) |
 
----
+🔗 **[Explore All My Automation Gists](https://gist.github.com/nitinnegi2121)**
 
 ### 💼 Freelance & Collaboration
 
