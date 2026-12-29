@@ -63,7 +63,7 @@ I'm interested in building useful digital products and collaborating on interest
 
 - [GitHub](https://github.com/nitinnegi2121)
 - [Portfolio – Nexa Digital](https://nexa-digital-orpin.vercel.app/)
-- [LinkedIn – Add your profile URL]
+- [LinkedIn –(https://www.linkedin.com/in/nitin-singh122/)]
 
 ---
 
